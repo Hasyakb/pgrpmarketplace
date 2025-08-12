@@ -1,3 +1,4 @@
+psycopg2-binary
 Flask-Migrate
 anyio==4.9.0
 bcrypt==4.3.0
